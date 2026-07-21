@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future Engineers Opportunities</title>
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --blue: #1f5f99;
+      --light-blue: #eaf4fb;
+      --gold: #f2b84b;
+      --text: #1e293b;
+      --muted: #5f6b7a;
+      --white: #ffffff;
+      --border: #dbe7f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7fafc;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: var(--white);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 14px;
+      font-size: clamp(2.3rem, 6vw, 4.6rem);
+      line-height: 1.05;
+    }
+
+    header p {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      text-align: center;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 5px 10px;
+      color: var(--blue);
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      width: min(1100px, 92%);
+      margin: 40px auto;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 2rem;
+      margin-bottom: 16px;
+      border-left: 6px solid var(--gold);
+      padding-left: 12px;
+    }
+
+    h3 {
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+
+    .intro {
+      background: var(--white);
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(15, 35, 60, 0.08);
+      font-size: 1.08rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 6px 18px rgba(15, 35, 60, 0.06);
+    }
+
+    .card .icon {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin-bottom: 0;
+    }
+
+    .highlight {
+      background: var(--light-blue);
+      border-left: 6px solid var(--blue);
+      padding: 24px;
+      border-radius: 10px;
+    }
+
+    .career-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .career {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, var(--blue), var(--navy));
+      color: var(--white);
+      padding: 36px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: var(--white);
+      border-left: none;
+      padding-left: 0;
+      margin-top: 0;
+    }
+
+    .rationale,
+    .references {
+      background: var(--white);
+      padding: 30px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .references p {
+      padding-left: 1.5rem;
+      text-indent: -1.5rem;
+      margin-bottom: 16px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 22px;
+      margin-top: 50px;
+      font-size: 0.95rem;
+    }
+
+    @media print {
+      nav {
+        display: none;
+      }
+
+      body {
+        background: white;
+      }
+
+      .card, .intro, .rationale, .references {
+        box-shadow: none;
+      }
+
+      section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Future Engineers Opportunities</h1>
+    <p>Building the technology of tomorrow through technical knowledge, communication, teamwork, and creative problem solving.</p>
+    <p style="margin-top:20px;font-size:1.1rem;font-weight:bold;">By Ethan Hewell</p>
+  </header>
+
+  <nav>
+    <a href="#why">Why Engineering</a>
+    <a href="#demand">Demand</a>
+    <a href="#skills">Skills</a>
+    <a href="#careers">Careers</a>
+    <a href="#prepare">How to Prepare</a>
+    <a href="#rationale">Rationale</a>
+    <a href="#references">References</a>
+  </nav>
+
+  <main>
+    <section id="why">
+      <h2>Why Choose Aerospace or Mechanical Engineering?</h2>
+      <div class="intro">
+        Engineers solve real-world problems that improve the way people live and work. They design aircraft, spacecraft, robotics, renewable energy systems, vehicles, medical equipment, and many other technologies that make everyday life safer and more efficient. Engineering is not only about building machines. It is also about creating solutions, improving existing systems, and developing new ideas that can shape the future.
+      </div>
+    </section>
+
+    <section id="demand">
+      <h2>Why Are Engineers in High Demand?</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">✈️</div>
+          <h3>Growing Industries</h3>
+          <p>Aerospace, defense, manufacturing, transportation, and energy companies continue to expand and need skilled engineers.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🤖</div>
+          <h3>Rapid Technology</h3>
+          <p>New technologies in robotics, automation, artificial intelligence, and advanced materials require engineers with modern skills.</p>
+        </div>
+        <div class="card">
+          <div class="icon">👥</div>
+          <h3>Workforce Changes</h3>
+          <p>As experienced engineers retire, companies need a new generation of professionals to fill important technical roles.</p>
+        </div>
+        <div class="card">
+          <div class="icon">💡</div>
+          <h3>Complex Problems</h3>
+          <p>Organizations need creative thinkers who can design safe, efficient, and practical solutions to complicated problems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills Every Engineer Needs</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li>Mathematics</li>
+            <li>Physics</li>
+            <li>Computer-Aided Design (CAD)</li>
+            <li>Programming</li>
+            <li>Data analysis</li>
+            <li>Engineering design</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Leadership</li>
+            <li>Critical thinking</li>
+            <li>Adaptability</li>
+            <li>Time management</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="highlight" style="margin-top: 22px;">
+        <strong>Success takes more than technical knowledge.</strong> Engineers often work in teams, explain complex ideas to people from different backgrounds, manage deadlines, and make decisions that affect safety and performance. Strong communication and teamwork skills are just as important as knowing how to solve equations or use design software.
+      </div>
+    </section>
+
+    <section id="careers">
+      <h2>Engineering Career Paths</h2>
+      <div class="career-grid">
+        <div class="career">Aerospace Engineer</div>
+        <div class="career">Mechanical Engineer</div>
+        <div class="career">Robotics Engineer</div>
+        <div class="career">Automotive Engineer</div>
+        <div class="career">Energy Systems Engineer</div>
+        <div class="career">Defense Systems Engineer</div>
+        <div class="career">Manufacturing Engineer</div>
+        <div class="career">Research and Development Engineer</div>
+      </div>
+    </section>
+
+    <section id="prepare">
+      <h2>How Can You Prepare?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Build Your Knowledge</h3>
+          <p>Take challenging math and science courses and learn the basic principles behind engineering design.</p>
+        </div>
+        <div class="card">
+          <h3>Gain Experience</h3>
+          <p>Join robotics, STEM, or engineering clubs and participate in hands-on projects or competitions.</p>
+        </div>
+        <div class="card">
+          <h3>Learn Useful Tools</h3>
+          <p>Practice with CAD software, basic programming, spreadsheets, and data analysis tools.</p>
+        </div>
+        <div class="card">
+          <h3>Develop People Skills</h3>
+          <p>Work on communication, teamwork, leadership, and problem solving through group projects and activities.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="cta">
+        <h2>Your Future Starts Here</h2>
+        <p>Engineering is about solving problems, improving safety, advancing technology, and creating a better future. If you enjoy learning how things work, thinking creatively, and working with technology, aerospace or mechanical engineering may be the right career path for you.</p>
+      </div>
+    </section>
+
+    <section id="references">
+      <h2>References</h2>
+      <div class="references">
+        <p>Abualigah, L., Diabat, A., Mirjalili, S., Abd Elaziz, M., &amp; Gandomi, A. H. (2022). <em>The arithmetic optimization algorithm</em>. <em>Neural Computing and Applications</em>.</p>
+
+        <p>Bauranov, A., &amp; Rakas, J. (2021). Designing airspace for urban air mobility: A review of concepts and approaches. <em>Progress in Aerospace Sciences</em>.</p>
+
+        <p>Georgantzinos, S. K., Giannopoulos, G. I., &amp; Anifantis, N. K. (2023). Composites in aerospace and mechanical engineering. <em>Materials</em>.</p>
+
+        <p>Shukla, A., et al. (2026). Root cause analysis of the global semiconductor shortage. <em>Journal of the Institution of Engineers (India): Series C</em>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Module 7 Research Translation Project • Website Rough Draft
+  </footer>
+</body>
+</html>
